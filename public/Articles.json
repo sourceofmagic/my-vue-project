@@ -1,0 +1,39 @@
+{
+    "articles": [
+    {
+        "id": "1",
+        "title": "Научная статья",
+        "author": "Максим Мегамозгов",
+        "body": "Занимайтесь наукой! Да здравствует научный прогресс!",
+        "date": "20.09.2009",
+        "isPublished": true,
+        "image": "https://img.freepik.com/free-photo/atom-biotechnology-nuclear-medicine-with-scientist-rsquo-s-hands-digital-transformation-remix_53876-126746.jpg?ga=GA1.1.1163291879.1775228498&semt=ais_hybrid&w=740&q=80"
+    },
+    {
+        "id": "2",
+        "title": "Бесполезная статья",
+        "author": "Петр Балбесов",
+        "body": "Бла бла бла бла бла бла",
+        "date": "11.02.2026",
+        "isPublished": false,
+        "image": "https://avatars.mds.yandex.net/i?id=2a50799e1d3afecb516452d85a3b0919cff91b97-5285663-images-thumbs&n=13"
+    },
+    {
+        "id": "3",
+        "title": "Статья о правильном питании",
+        "author": "Иван Пертушкин",
+        "body": "Пейте воду, правильно питайтесь, гуляйте с собакой.",
+        "date": "13.12.2019",
+        "isPublished": true,
+        "image": "https://png.pngtree.com/thumb_back/fh260/background/20230610/pngtree-picture-of-a-blue-bird-on-a-black-background-image_2937385.jpg"
+    },
+    {
+        "id": "4",
+        "title": "Журнальная статья",
+        "author": "Фома Папарацци",
+        "body": "Свежие сплетни про звёзд!",
+        "date": "01.01.2001",
+        "isPublished": true,
+        "image": "https://avatarko.ru/img/kartinka/1/multfilm_pingviny.jpg"
+    }
+]}

@@ -1,0 +1,33 @@
+{
+  "name": "articles-project",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test-ct": "playwright test -c playwright-ct.config.cjs"
+  },
+  "dependencies": {
+    "@primeuix/themes": "^2.0.3",
+    "pinia": "^3.0.4",
+    "primeflex": "^4.0.0",
+    "primeicons": "^7.0.0",
+    "primelocale": "^2.3.1",
+    "primevue": "^4.5.4",
+    "vue": "^3.5.27",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@playwright/experimental-ct-vue": "^1.59.1",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.0",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "vite": "^7.3.1",
+    "vite-plugin-vue-devtools": "^8.0.5"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
